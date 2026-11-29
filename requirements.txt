@@ -1,16 +1,20 @@
-bcrypt==4.1.2
-Pillow==10.1.0
-matplotlib==3.8.2
-pandas==2.1.4
-openpyxl==3.1.2
-reportlab==4.0.7
-python-barcode==0.15.1
-# Inventory Management System - Requirements
-# Python 3.8 or higher required
+# Requirements for Inventory Management System
+# Part of Part 8/9: Dependencies and Refactoring
+# Generated: 2025-11-30
 
-# Core dependencies (included with Python standard library)
-# tkinter - GUI framework (usually included with Python)
-# sqlite3 - Database (included with Python)
+# Core dependencies
+bcrypt>=4.0.0
+pandas>=2.0.0
+python-barcode>=0.16.0
+Pillow>=10.0.0
 
-# No external dependencies required!
-# This application uses only Python standard library modules.
+# Development dependencies
+pytest>=7.0.0
+pylint>=4.0.0
+autopep8>=2.0.0
+autoflake>=2.0.0
+pyupgrade>=3.0.0
+
+# Type checking (optional)
+# mypy>=1.0.0
+# types-requests>=2.0.0
