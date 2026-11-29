@@ -3,11 +3,11 @@ Products View
 """
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
-from models.product import ProductManager
-from models.category import CategoryManager
-from models.supplier import SupplierManager
-from utils.barcode_gen import BarcodeGenerator
-from utils.data_utils import DataExporter, DataImporter
+from src.models.product import ProductManager
+from src.models.category import CategoryManager
+from src.models.supplier import SupplierManager
+from src.utils.barcode_gen import BarcodeGenerator
+from src.utils.data_utils import DataExporter, DataImporter
 
 
 class ProductsView:

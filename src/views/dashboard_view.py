@@ -3,7 +3,7 @@ Dashboard View
 """
 import tkinter as tk
 from tkinter import ttk
-from models.reports import ReportManager
+from src.models.reports import ReportManager
 from datetime import datetime
 
 

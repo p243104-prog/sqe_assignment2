@@ -1,7 +1,7 @@
 """Suppliers View"""
 import tkinter as tk
 from tkinter import ttk, messagebox
-from models.supplier import SupplierManager
+from src.models.supplier import SupplierManager
 
 class SuppliersView:
     def __init__(self, parent, db, current_user):

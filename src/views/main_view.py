@@ -3,17 +3,17 @@ Main Application View
 """
 import tkinter as tk
 from tkinter import ttk, messagebox
-from views.dashboard_view import DashboardView
-from views.products_view import ProductsView
-from views.categories_view import CategoriesView
-from views.suppliers_view import SuppliersView
-from views.purchases_view import PurchasesView
-from views.sales_view import SalesView
-from views.customers_view import CustomersView
-from views.reports_view import ReportsView
-from views.expenses_view import ExpensesView
-from views.settings_view import SettingsView
-from views.users_view import UsersView
+from src.views.dashboard_view import DashboardView
+from src.views.products_view import ProductsView
+from src.views.categories_view import CategoriesView
+from src.views.suppliers_view import SuppliersView
+from src.views.purchases_view import PurchasesView
+from src.views.sales_view import SalesView
+from src.views.customers_view import CustomersView
+from src.views.reports_view import ReportsView
+from src.views.expenses_view import ExpensesView
+from src.views.settings_view import SettingsView
+from src.views.users_view import UsersView
 
 
 class MainView:

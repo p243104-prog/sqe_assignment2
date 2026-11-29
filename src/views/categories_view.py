@@ -3,7 +3,7 @@ Categories View - Simplified
 """
 import tkinter as tk
 from tkinter import ttk, messagebox
-from models.category import CategoryManager
+from src.models.category import CategoryManager
 
 
 class CategoriesView:
